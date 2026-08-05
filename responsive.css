@@ -1,0 +1,26 @@
+@media(max-width: 768px){
+
+
+header .menu nav{
+    flex-direction: column;
+    margin: 0 auto;
+    gap: 25px;
+
+}
+
+header .menu nav ul{
+    flex-direction: column;
+    gap:25px
+}
+
+main .noticias-destaque {
+    flex-direction: column;
+}
+
+}
+#mais-noticias{
+    flex-direction: column;
+}
+
+
+
